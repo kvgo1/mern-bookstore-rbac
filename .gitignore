@@ -1,0 +1,19 @@
+# dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# environment files
+.env
+server/.env
+client/.env
+
+# logs
+*.log
+
+# build folders
+dist/
+build/
+
+# OS files
+.DS_Store
